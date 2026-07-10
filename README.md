@@ -272,11 +272,11 @@ Microlink Information Technology & Business College
 
 🌍 **Portfolio:** **https://eyuel-teklu-portfolio.vercel.app**
 
-💼 **LinkedIn:** **https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME**
+💼 **LinkedIn:** **www.linkedin.com/in/eyuel-teklu**
 
 💻 **GitHub:** **https://github.com/Eyeyuel**
 
-💬 **Telegram:** **https://t.me/YOUR_TELEGRAM_USERNAME**
+💬 **Telegram:** **https://t.me/Eyuel_Teklu**
 
 📱 **WhatsApp:** **https://wa.me/251979409973**
 
