@@ -20,8 +20,16 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://t.me/YOUR_TELEGRAM_USERNAME">
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<a href="https://wa.me/251979409973">
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 </p>
@@ -32,65 +40,143 @@
 
 # 💻 About Me
 
-I'm a **Software Engineering graduate** and **Full-Stack Developer** with experience building modern web applications using **Next.js**, **NestJS**, **React**, **Node.js**, and **TypeScript**.
+I'm a **Software Engineering graduate** and **Full-Stack Developer** specializing in **Next.js**, **NestJS**, **React**, **Node.js**, and **TypeScript**.
 
-I enjoy building software that is:
-
-- ⚡ Fast
-- 🔒 Secure
-- 📈 Scalable
-- 🧩 Maintainable
-- 🚀 Production Ready
-
-My primary focus is creating enterprise-grade applications with clean architecture, scalable backend systems, and responsive user experiences.
+I build **fast, secure, scalable, and maintainable** web applications with clean architecture and modern development practices.
 
 ---
 
 # 🚀 Tech Stack
 
-## Languages
+### Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=ts,js,python,java"/>
 </p>
 
-## Frontend
+### Frontend
 
 <p>
 <img src="https://skillicons.dev/icons?i=nextjs,react,angular,html,css,tailwind"/>
 </p>
 
-## Backend
+### Backend
 
 <p>
 <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express"/>
 </p>
 
-## Databases
+### Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
 </p>
 
-## DevOps & Tools
+### DevOps & Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman"/>
 </p>
 
-**Also Experienced With**
+## ⚡ Additional Expertise
 
-- Nx Monorepo
-- RabbitMQ
-- REST APIs
-- Authentication & Authorization
-- RBAC
-- Microservices Architecture
-- Database Design
-- API Integration
-- Performance Optimization
-- Git Workflow
-- Clean Architecture
+<table>
+<tr>
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="22" style="vertical-align:middle;"> <strong>Docker</strong>
+
+</td>
+
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/git/F05032" width="22" style="vertical-align:middle;"> <strong>Git</strong>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="22" style="vertical-align:middle;"> <strong>GitHub</strong>
+
+</td>
+
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/rabbitmq/FF6600" width="22" style="vertical-align:middle;"> <strong>RabbitMQ</strong>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/postman/FF6C37" width="22" style="vertical-align:middle;"> <strong>Postman</strong>
+
+</td>
+
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/insomnia/5849BE" width="22" style="vertical-align:middle;"> <strong>Insomnia</strong>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+<img src="https://cdn.simpleicons.org/nx/143055" width="22" style="vertical-align:middle;"> <strong>Nx Monorepo</strong>
+
+</td>
+
+<td align="left">
+
+🏗️ <strong>Microservices</strong>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+🧩 <strong>System Design</strong>
+
+</td>
+
+<td align="left">
+
+🔌 <strong>REST APIs</strong>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+🔒 <strong>Authentication & Authorization</strong>
+
+</td>
+
+<td align="left">
+
+🗄️ <strong>Database Design</strong>
+
+</td>
+
+</tr>
+
+</table>
 
 ---
 
@@ -98,65 +184,31 @@ My primary focus is creating enterprise-grade applications with clean architectu
 
 ## 🏢 Multi-Tenant Inventory Management System
 
-Enterprise-grade inventory management platform built using an **Nx Monorepo** and **Microservices Architecture**.
+Enterprise inventory management platform built for scalability and maintainability.
 
-### Highlights
+**Tech:** Next.js • NestJS • PostgreSQL • RabbitMQ • Docker • Nx Monorepo
 
-- NestJS Microservices
-- RabbitMQ Messaging
-- Next.js Frontend
-- PostgreSQL
-- JWT Authentication
-- Role-Based Access Control
-- Dashboard & Reporting
-- Docker Ready
-- Scalable Architecture
+Built with Microservices architecture, secure authentication, dashboards, and reporting.
 
 ---
 
 ## 🏠 Real Estate Payment Management System
 
-A complete payment management platform designed for real estate businesses.
+Full-stack platform for managing payments and member information.
 
-### Features
+**Tech:** Next.js • MySQL • REST APIs • Authentication
 
-- Next.js Full-Stack Application
-- Secure REST APIs
-- Authentication
-- MySQL Database
-- Payment Management
-- Member Management
-- Responsive Dashboard
+Features payment tracking, member management, and a responsive dashboard.
 
 ---
 
 ## 📦 Mekazino Inventory Management System
 
-Frontend application focused on performance and user experience.
+Modern inventory management interface focused on speed and usability.
 
-### Features
+**Tech:** Next.js • React • TypeScript • REST APIs
 
-- Next.js
-- React
-- TypeScript
-- Search & Filtering
-- REST API Integration
-- Reusable Components
-- Responsive Design
-
----
-
-# 🧠 What I Enjoy Building
-
-- Full-Stack SaaS Applications
-- Enterprise Dashboards
-- REST APIs
-- Microservices
-- Authentication Systems
-- Inventory Systems
-- Management Systems
-- Business Applications
-- Developer Tools
+Includes reusable components, search, filtering, and responsive design.
 
 ---
 
@@ -164,33 +216,27 @@ Frontend application focused on performance and user experience.
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=Eyeyuel&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Eyeyuel&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Eyeyuel&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eyeyuel&layout=compact&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Eyeyuel&layout=compact&theme=tokyonight&hide_border=true)
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Eyeyuel&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-# 🏆 Core Strengths
+# 🏆 Core Skills
 
-- Full-Stack Development
-- Next.js Development
-- NestJS Development
-- REST API Development
-- Microservices
-- TypeScript
-- Docker
-- PostgreSQL
-- MySQL
-- MongoDB
-- Clean Code
-- Software Architecture
-- Authentication & Authorization
-- Performance Optimization
-- Scalable Systems
+🏗 **Architecture:** Microservices • Nx Monorepo • System Design • Clean Architecture
+
+⚙️ **Full-Stack Development:** Next.js • NestJS • React • Node.js • TypeScript • REST APIs
+
+🗄 **Data & Infrastructure:** PostgreSQL • MySQL • MongoDB • RabbitMQ • Docker
+
+🔐 **Security & Engineering:** Authentication • Authorization • RBAC • API Integration
 
 ---
 
@@ -206,20 +252,17 @@ Microlink Information Technology & Business College
 
 # 🌍 Languages
 
-- 🇪🇹 Amharic — Professional
-- 🇬🇧 English — Professional
--  Tigrinya — Professional
+**Amharic** • Professional
+
+**English** • Professional
+
+**Tigrinya** • Professional
 
 ---
 
 # 💡 Interests
 
-- Artificial Intelligence
-- Software Engineering
-- Open Source
-- Robotics & Automation
-- Game Development
-- Distributed Systems
+**Artificial Intelligence • Open Source • Robotics • Game Development**
 
 ---
 
@@ -240,40 +283,13 @@ Microlink Information Technology & Business College
 📞 **Phone:** **+251 979 409 973**
 
 📍 **Location:** **Addis Ababa, Ethiopia**
+
 ---
-
-<p>
-
-<a href="https://eyuel-teklu-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="mailto:eyueltk@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Eyeyuel">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://t.me/YOUR_TELEGRAM_USERNAME">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/251979409973">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-</p>
 
 <div align="center">
 
-### "Building software that scales, performs, and solves real-world problems."
+### *"Building software that scales, performs, and solves real-world problems."*
 
-⭐ If you like my work, consider following my GitHub.
+⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
 
 </div>
