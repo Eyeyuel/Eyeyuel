@@ -216,11 +216,11 @@ Includes reusable components, search, filtering, and responsive design.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Eyeyuel&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=Eyeyuel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eyeyuel&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Eyeyuel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
-<br><br>
+<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Eyeyuel&theme=tokyonight&hide_border=true"/>
 
